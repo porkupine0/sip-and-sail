@@ -3,7 +3,7 @@
 const { chromium } = require('playwright');
 const path = require('path');
 const OUT = p => path.join(__dirname, 'shots', p);
-const MSG = obj => ({ id: 'msg_test', type: 'message', role: 'assistant', model: 'claude-opus-5-5', content: [{ type: 'text', text: JSON.stringify(obj) }],
+const MSG = obj => ({ id: 'msg_test', type: 'message', role: 'assistant', model: 'claude-opus-5-6', content: [{ type: 'text', text: JSON.stringify(obj) }],
   stop_reason: 'end_turn', stop_sequence: null, usage: { input_tokens: 10, output_tokens: 10, cache_creation_input_tokens: 0, cache_read_input_tokens: 0 } });
 const ing = (qty, unit, ingredient, extra) => Object.assign({ qty, unit, ingredient, newName: '', detail: '', optional: false }, extra || {});
 const drink = o => Object.assign({ garnish: '', note: '', flavors: [], wellKnown: false, glass: 'coupe', method: 'sh', category: 'martini' }, o);

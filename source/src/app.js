@@ -919,7 +919,7 @@
   // ---------- DESCRIBE IT (Mood tab) ----------
   // Claude picks from this app's own recipes when the web app is online with a key; keyword matching otherwise.
   const AI_OK = !!window.SIPSAIL_AI && (location.protocol === 'https:' || location.hostname === 'localhost');
-  const MODEL = 'claude-opus-5-5';
+  const MODEL = 'claude-opus-5-6';
   const SDK_URL = './vendor/anthropic-sdk-0.131.0.js';
   let apiKey = AI_OK ? store.get('apikey', '') : '';
   let keyStatus = '', keyDropArmed = 0;
